@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeetMetric</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="container">
+    <div id="titleWithDarkMode">
+        <h1>LEETMETRIC</h1>
+    <button id="toggleTheme">&#x1F319</button>
+    </div>
+    
+
+    <div id="usernameContainer">
+        <p>Enter your username below:</p>
+        <div id="usernameInputContainer">
+            <input type="text" id="userInputBox">
+            <button id="searchButton">Search</button>
+        </div>
+    </div>
+
+    <div id="statsContainer">
+        <div class="progressItem">
+            <div id="easyProgressCircle" class="circle easy">
+                <span id="easyLabel">0%</span>
+                <span>Easy</span>
+            </div>
+        </div>
+
+        <div class="progressItem">
+            <div id="mediumProgressCircle" class="circle medium">
+                <span id="mediumLabel">0%</span>
+                <span>Medium</span>
+            </div>
+        </div>
+
+        <div class="progressItem">
+            <div id="hardProgressCircle" class="circle hard">
+                <span id="hardLabel">0%</span>
+                <span>Hard</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="statsCard"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
