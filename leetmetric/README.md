@@ -40,13 +40,10 @@ leetmetric/
 ## 📸 Screenshots
 
 ### UI
-![UI](./screenshots/ui.png)
+![UI](./screenshots/leetcodeDarkModeUi.jpg)
 
 ### Results
-![Results](./screenshots/result.png)
+![Results](./screenshots/leetmeticResults.jpg)
 
-### Progress Visualization
-![Progress](./screenshots/progress.png)
----
 
 Made with focus on improving frontend + problem-solving workflow.
