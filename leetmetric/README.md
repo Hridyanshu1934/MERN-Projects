@@ -37,7 +37,16 @@ leetmetric/
 * Add backend (Node + Express)
 * Store user history
 * Add authentication
+## 📸 Screenshots
 
+### UI
+![UI](./screenshots/ui.png)
+
+### Results
+![Results](./screenshots/result.png)
+
+### Progress Visualization
+![Progress](./screenshots/progress.png)
 ---
 
 Made with focus on improving frontend + problem-solving workflow.
